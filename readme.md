@@ -18,6 +18,7 @@ The world and its devices are quickly becoming more connected through the shiny 
 ---
 
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts including network scanning, OSINT reconnaissance, and automated infrastructure security assessment. MIT licensed.
 ### **Table of Contents**
 
 - [Industrial Control Systems](#industrial-control-systems)
